@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7'
-        - 'cachix/cachix-action@5f2d7c5294214f71b873db4b969586b980625e71'
+        - 'cachix/cachix-action@982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d'
         - 'cihelper/action-semanticrelease-npm@v1'
         - 'determinatesystems/nix-installer-action@v23'
 dependencies:
@@ -19,9 +19,9 @@ dependencies:
         commit: 'sha1-49933ea5288caeca8642d1e84afbd3f7d6820020'
         owner_id: 44036562
         repo_id: 189476904
-    'cachix/cachix-action@5f2d7c5294214f71b873db4b969586b980625e71':
-        ref: 'master'
-        commit: 'sha1-5f2d7c5294214f71b873db4b969586b980625e71'
+    'cachix/cachix-action@982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d':
+        ref: 'v18.0.0'
+        commit: 'sha1-982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d'
         owner_id: 36824654
         repo_id: 211717886
     'cihelper/action-semanticrelease-npm@v1':
